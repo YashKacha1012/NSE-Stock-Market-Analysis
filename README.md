@@ -32,6 +32,6 @@ Images/
 Report/
 ```
 
-## 🚀 Author
+##  Author
 
-**Kuldipsinh Jethwa**
+**Yash Kacha**
